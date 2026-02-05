@@ -1,0 +1,1 @@
+Agent Development Quick Reference Guide - Comprehensive guide covering 11 topics: prompt design, tool design, memory management, collaboration, deployment, evaluation, security, performance, advanced patterns, observability, and cost management. 
